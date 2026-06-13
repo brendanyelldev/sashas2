@@ -1,0 +1,150 @@
+---
+import "../styles/global.css";
+
+const lodgifyBookingUrl = "https://book.sashasretreat.com.au";
+const navItems = [
+  ["Accommodation", "#accommodation"],
+  ["Gallery", "#gallery"],
+  ["Hunter Valley", "#local"],
+  ["Direct Booking", "#booking"],
+];
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sascha's Retreat is a luxury farmstead escape in the Hunter Valley, designed for peaceful stays, wine-country weekends, and direct bookings."
+    />
+    <title>Sascha's Retreat | Luxury Hunter Valley Farmstay</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Sascha's Retreat home">
+        <img src="/sashas-retreat-logo.png" alt="Sascha's Retreat" />
+      </a>
+      <nav aria-label="Main navigation">
+        {navItems.map(([label, href]) => <a href={href}>{label}</a>)}
+      </nav>
+      <a class="header-cta" href={lodgifyBookingUrl}>Book Now</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-media" aria-label="Sascha's Retreat in the Hunter Valley">
+          <img src="/sashas-retreat-logo.png" alt="Sascha's Retreat luxury farmstead escape in the Hunter Valley" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Luxury farmstead escape in the Hunter Valley</p>
+          <h1>Slow down in wine country, with direct booking made simple.</h1>
+          <p>
+            A polished home for Sascha's Retreat, built to convert more guests directly while Lodgify manages
+            availability, rates, payments, and channel sync behind the scenes.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href={lodgifyBookingUrl}>Check Availability</a>
+            <a class="button secondary" href="#accommodation">Explore the Stay</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="Retreat highlights">
+        <article>
+          <span>Private farmstead</span>
+          <strong>Room to gather, rest, and reconnect</strong>
+        </article>
+        <article>
+          <span>Hunter Valley base</span>
+          <strong>Close to wineries, restaurants, and wedding venues</strong>
+        </article>
+        <article>
+          <span>Direct booking</span>
+          <strong>Exclusive guest perks through the Lodgify booking flow</strong>
+        </article>
+      </section>
+
+      <section id="accommodation" class="section two-column">
+        <div>
+          <p class="eyebrow">Accommodation</p>
+          <h2>A considered country stay with premium touches.</h2>
+        </div>
+        <div class="section-copy">
+          <p>
+            Position the property around the things premium Hunter Valley guests search for: privacy, space,
+            comfort, wine-country access, and an easy booking experience.
+          </p>
+          <ul class="feature-list">
+            <li>Luxury farmstead accommodation for relaxed weekends and longer escapes.</li>
+            <li>Direct booking incentives such as late checkout, local wine, or seasonal offers.</li>
+            <li>SEO-ready content for Hunter Valley accommodation, farmstay, weddings, and local attractions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery" aria-label="Gallery preview">
+        <div class="gallery-card large">
+          <span>Farmstead exterior</span>
+        </div>
+        <div class="gallery-card">
+          <span>Country kitchen</span>
+        </div>
+        <div class="gallery-card">
+          <span>Outdoor dining</span>
+        </div>
+        <div class="gallery-card">
+          <span>Evening firepit</span>
+        </div>
+      </section>
+
+      <section id="local" class="section split-band">
+        <div>
+          <p class="eyebrow">Hunter Valley</p>
+          <h2>Built for guests planning the whole weekend.</h2>
+        </div>
+        <div class="local-grid">
+          <article>
+            <h3>Wineries</h3>
+            <p>Guide guests toward nearby cellar doors and tour-friendly stays.</p>
+          </article>
+          <article>
+            <h3>Weddings</h3>
+            <p>Capture venue-adjacent searches for groups attending Hunter Valley events.</p>
+          </article>
+          <article>
+            <h3>Restaurants</h3>
+            <p>Showcase easy access to long lunches, chef-hatted dining, and local produce.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="booking" class="booking">
+        <div>
+          <p class="eyebrow">Powered by Lodgify</p>
+          <h2>Direct booking without calendar chaos.</h2>
+          <p>
+            Lodgify can sit on a branded booking subdomain while keeping Airbnb and Booking.com calendars,
+            pricing, guest details, payments, and confirmations synchronised.
+          </p>
+        </div>
+        <div class="booking-panel">
+          <h3>Direct Booking Perks</h3>
+          <ul>
+            <li>Best available direct rate</li>
+            <li>Optional welcome wine offer</li>
+            <li>Late checkout when available</li>
+          </ul>
+          <a class="button primary" href={lodgifyBookingUrl}>Book Direct</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="/sashas-retreat-logo.png" alt="Sascha's Retreat" />
+      <p>Luxury farmstead escape in the Hunter Valley.</p>
+      <a href={lodgifyBookingUrl}>Book with Lodgify</a>
+    </footer>
+  </body>
+</html>
